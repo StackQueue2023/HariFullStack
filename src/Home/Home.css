@@ -1,0 +1,14 @@
+.links{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    text-decoration: none;
+}
+.navlink{
+    color: green;
+    text-decoration: none;
+}
+.navlink.active{
+    color: green;
+    border-bottom: 3px solid blue;
+}
